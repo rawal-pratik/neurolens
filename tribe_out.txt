@@ -1,0 +1,13 @@
+Loading TRIBE model...
+TRIBE model loaded!
+Events: 6 rows
+   type                     text  start  duration
+0  Text  The dog chased the ball    0.0       1.5
+1  Word                      The    0.0       0.3
+2  Word                      dog    0.3       0.3
+3  Word                   chased    0.6       0.3
+4  Word                      the    0.9       0.3
+5  Word                     ball    1.2       0.3
+
+Running predict...
+ERROR: RuntimeError: Model loading went wrong

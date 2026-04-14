@@ -1,0 +1,5 @@
+pip install fastapi uvicorn numpy httpx python-multipart
+cd frontend && npm install
+cd .. && NEUROLENS_USE_MOCK=true python run.py
+# In another terminal:
+cd frontend && npm run dev

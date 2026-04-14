@@ -1,0 +1,71 @@
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:25:12 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:25:12 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:25:12 WARNING] Removing extractor video as there are no corresponding events
+[21:25:12 WARNING] Removing extractor audio as there are no corresponding events
+[21:25:12 INFO] Preparing extractor: text
+  0%|          | 0/5 [00:00<?, ?it/s]
+Computing word embeddings:   0%|          | 0/2 [00:00<?, ?it/s][A
+
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s][A[ALoading weights: 100%|##########| 254/254 [00:00<00:00, 25145.23it/s]
+Computing word embeddings:   0%|          | 0/2 [00:03<?, ?it/s]
+Traceback (most recent call last):
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\text.py", line 312, in model
+    self._model = self._load_model()
+                  ^^^^^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\text.py", line 350, in _load_model
+    model.to(self.device)
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\transformers\modeling_utils.py", line 3574, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\torch\nn\modules\module.py", line 1343, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\torch\nn\modules\module.py", line 903, in _apply
+    module._apply(fn)
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\torch\nn\modules\module.py", line 930, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\torch\nn\modules\module.py", line 1329, in convert
+    return t.to(
+           ^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\torch\cuda\__init__.py", line 310, in _lazy_init
+    raise AssertionError("Torch not compiled with CUDA enabled")
+AssertionError: Torch not compiled with CUDA enabled
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "d:\ni-project\neurolens\test_tribe.py", line 50, in <module>
+    preds, segs = model.predict(events, verbose=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ni-project\tribev2-main\tribev2\demo_utils.py", line 358, in predict
+    loader = self.data.get_loaders(events=events, split_to_build="all")["all"]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ni-project\tribev2-main\tribev2\main.py", line 216, in get_loaders
+    extractor.prepare(events)
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py", line 202, in prepare
+    self._get_data(events)
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\exca\map.py", line 350, in _method_override
+    return self._method_override_futures(items)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\exca\map.py", line 472, in _method_override_futures
+    out = self._call_and_store(
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\exca\map.py", line 541, in _call_and_store
+    for item, output in in_out:
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\text.py", line 413, in _get_data
+    inputs = self.tokenizer(
+             ^^^^^^^^^^^^^^
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\text.py", line 356, in tokenizer
+    self.model
+  File "C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\text.py", line 316, in model
+    raise RuntimeError("Model loading went wrong") from e
+RuntimeError: Model loading went wrong
+  0%|          | 0/5 [00:03<?, ?it/s]

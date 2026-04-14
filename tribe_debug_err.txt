@@ -1,0 +1,733 @@
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:29:19 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:29:19 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:29:20 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:29:20 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:29:20 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+  0%|          | 0/5 [00:00<?, ?it/s]
+Computing word embeddings:   0%|          | 0/2 [00:00<?, ?it/s][ADEBUG:httpcore.connection:connect_tcp.started host='huggingface.co' port=443 local_address=None timeout=10 socket_options=None
+DEBUG:httpcore.connection:connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C05F376190>
+DEBUG:httpcore.connection:start_tls.started ssl_context=<ssl.SSLContext object at 0x000002C05F369D90> server_hostname='huggingface.co' timeout=10
+DEBUG:httpcore.connection:start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x000002C060E60F90>
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 07 Apr 2026 15:59:21 GMT'), (b'Content-Type', b'text/plain; charset=utf-8'), (b'Content-Length', b'844'), (b'Connection', b'keep-alive'), (b'ETag', b'"47d4a5aa69cdef91a53b77f5c5583647a578ca0e"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529d9-4ca184fa5272933644fe0bcd;509abbdb-b99b-4232-b448-183e71747ef0'), (b'RateLimit', b'"resolvers";r=4992;t=29'), (b'RateLimit-Policy', b'"fixed window";"resolvers";q=5000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Repo-Commit', b'13afe5124825b4f3751f836b40dafda64c1ed062'), (b'Accept-Ranges', b'bytes'), (b'X-Hub-Cache', b'HIT'), (b'Content-Disposition', b'inline; filename*=UTF-8\'\'config.json; filename="config.json";'), (b'Content-Security-Policy', b"default-src *.opendns.com gateway.id.swg.umbrella.com *.sse.cisco.com *.ciscosecureaccess.cn 'none'; sandbox;"), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'2FpZl2-LhMZybDjVoJTZK1f-H-nG9eIYeuEdmlMNhka5lYiX2YlnzQ=='), (b'Via', b'HTTP/1.1 s_proxy_mum2')])
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/meta-llama/Llama-3.2-3B/resolve/main/config.json "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 07 Apr 2026 15:59:22 GMT'), (b'Content-Type', b'text/plain; charset=utf-8'), (b'Content-Length', b'50500'), (b'Connection', b'keep-alive'), (b'ETag', b'"cb9ec25536e44d86778b10509d3e5bdca459a5cf"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529da-4cd0a5a57be69f203f0fcea2;f2bbb7db-53ee-4111-aeff-978a264af22d'), (b'RateLimit', b'"resolvers";r=4991;t=28'), (b'RateLimit-Policy', b'"fixed window";"resolvers";q=5000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Repo-Commit', b'13afe5124825b4f3751f836b40dafda64c1ed062'), (b'Accept-Ranges', b'bytes'), (b'X-Hub-Cache', b'HIT'), (b'Content-Disposition', b'inline; filename*=UTF-8\'\'tokenizer_config.json; filename="tokenizer_config.json";'), (b'Content-Security-Policy', b"default-src *.opendns.com gateway.id.swg.umbrella.com *.sse.cisco.com *.ciscosecureaccess.cn 'none'; sandbox;"), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'NpwkkU5JMM4rRTj-GhEurG84V71D2qkzD-kSBTAr8Nf27KwjQRRR3g=='), (b'Via', b'HTTP/1.1 s_proxy_mum2')])
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/meta-llama/Llama-3.2-3B/resolve/main/tokenizer_config.json "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 404, b'Not Found', [(b'Date', b'Tue, 07 Apr 2026 15:59:22 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Content-Length', b'64'), (b'Connection', b'keep-alive'), (b'ETag', b'W/"40-09f9IAqP13xarAhQxFS2W8rvRkM"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529da-6918c7bb59f57ad22b191ab9;d1deddac-52fe-4985-a20d-f8e84a40b121'), (b'RateLimit', b'"api";r=993;t=28'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Error-Code', b'EntryNotFound'), (b'X-Error-Message', b'additional_chat_templates does not exist on "main"'), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'9NNGjFVeorYgrlRYV1NCME8KbMazsrACFpt_9i396mC95N9JfWyYsg==')])
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/meta-llama/Llama-3.2-3B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 07 Apr 2026 15:59:22 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"9c5-os5QB4ibwN8ftiEv9W0Y96Ys/n4"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529da-56bc43782eea52e66c9639f8;d83fddf8-0a7d-43b3-be6e-d2ab4b49085d'), (b'RateLimit', b'"api";r=992;t=28'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'Wh1sotn9Nvl8127nWHZYdkyAGfPJRiJhG2mVJFR7hzKqvmUtB0Rrvw=='), (b'Via', b'HTTP/1.1 s_proxy_mum2')])
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/meta-llama/Llama-3.2-3B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 07 Apr 2026 15:59:24 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'content-encoding', b'gzip'), (b'ETag', b'W/"4c10-C7V2pGlugmPb6Ju0D8q7NetG4bs"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529dc-4949f1623e4c3076640b31ff;cccadc25-c88a-4c13-99d0-317fa1ebfcfe'), (b'RateLimit', b'"api";r=991;t=26'), (b'RateLimit-Policy', b'"fixed window";"api";q=1000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'vary', b'Accept-Encoding'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'TjYIeV0kdxaq5m2GJN5fyflKmT1toLo37jy8fqyoUVoPr640quM2Fw=='), (b'Via', b'HTTP/1.1 s_proxy_mum2')])
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/meta-llama/Llama-3.2-3B "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'GET']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+DEBUG:httpcore.http11:send_request_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_headers.complete
+DEBUG:httpcore.http11:send_request_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:send_request_body.complete
+DEBUG:httpcore.http11:receive_response_headers.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Tue, 07 Apr 2026 15:59:24 GMT'), (b'Content-Type', b'text/plain; charset=utf-8'), (b'Content-Length', b'844'), (b'Connection', b'keep-alive'), (b'ETag', b'"47d4a5aa69cdef91a53b77f5c5583647a578ca0e"'), (b'X-Powered-By', b'huggingface-moon'), (b'X-Request-Id', b'Root=1-69d529dc-325e20977a922d5e22dfac5f;74175163-2e19-4294-8c61-470a5fd588c2'), (b'RateLimit', b'"resolvers";r=4990;t=26'), (b'RateLimit-Policy', b'"fixed window";"resolvers";q=5000;w=300'), (b'cross-origin-opener-policy', b'same-origin'), (b'Referrer-Policy', b'strict-origin-when-cross-origin'), (b'Access-Control-Max-Age', b'86400'), (b'Access-Control-Allow-Origin', b'https://huggingface.co'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'X-Repo-Commit,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash'), (b'X-Repo-Commit', b'13afe5124825b4f3751f836b40dafda64c1ed062'), (b'Accept-Ranges', b'bytes'), (b'X-Hub-Cache', b'HIT'), (b'Content-Disposition', b'inline; filename*=UTF-8\'\'config.json; filename="config.json";'), (b'Content-Security-Policy', b"default-src *.opendns.com gateway.id.swg.umbrella.com *.sse.cisco.com *.ciscosecureaccess.cn 'none'; sandbox;"), (b'Via', b'HTTP/1.1 m_proxy_mum2'), (b'X-Amz-Cf-Pop', b'BOM78-P10'), (b'X-Amz-Cf-Id', b'JnAz2kQEpfA50ojDjn_1K9dVTOLNlk4F__zojYZXNgnVnofKP0nmIg=='), (b'Via', b'HTTP/1.1 s_proxy_mum2')])
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/meta-llama/Llama-3.2-3B/resolve/main/config.json "HTTP/1.1 200 OK"
+DEBUG:httpcore.http11:receive_response_body.started request=<Request [b'HEAD']>
+DEBUG:httpcore.http11:receive_response_body.complete
+DEBUG:httpcore.http11:response_closed.started
+DEBUG:httpcore.http11:response_closed.complete
+
+
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s][A[ALoading weights: 100%|##########| 254/254 [00:00<00:00, 13368.55it/s]
+ 20%|##        | 1/5 [00:05<00:23,  5.91s/it]
+Computing word embeddings:  50%|#####     | 1/2 [00:05<00:05,  5.91s/it][A100%|##########| 5/5 [00:06<00:00,  1.03it/s]100%|##########| 5/5 [00:06<00:00,  1.27s/it]
+
+Computing word embeddings: 100%|##########| 2/2 [00:06<00:00,  2.68s/it][AComputing word embeddings: 100%|##########| 2/2 [00:06<00:00,  3.16s/it]
+[21:29:27 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:29:27 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:29:27 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:29:38 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:29:39 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:29:39 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:29:39 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:29:39 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:29:39 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:29:39 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:29:40 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:29:50 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:29:50 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:29:51 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:29:51 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:29:51 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:29:51 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:29:51 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:29:51 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:02 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:02 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:03 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:03 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:03 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:03 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:03 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:03 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:13 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:13 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:14 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:14 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:14 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:14 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:14 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:15 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:24 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:24 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:25 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:25 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:25 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:25 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:25 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:26 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:35 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:35 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:36 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:36 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:36 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:36 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:36 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:37 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:47 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:47 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:48 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:48 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:48 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:48 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:48 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:48 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:30:58 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:30:58 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:30:59 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:30:59 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:30:59 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:30:59 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:30:59 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:30:59 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:31:09 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:31:09 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:31:10 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:31:10 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:31:10 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:31:10 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:31:10 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:31:10 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:31:20 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:31:20 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:31:21 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:31:21 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:31:21 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:31:21 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:31:21 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:31:21 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:31:31 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:31:31 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:31:32 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:31:32 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:31:32 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:31:32 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:31:32 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:31:32 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:31:42 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:31:42 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:31:43 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:31:43 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:31:43 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:31:43 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:31:43 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:31:44 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:31:53 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:31:53 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:31:54 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:31:54 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:31:54 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:31:54 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:31:54 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:31:55 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:32:04 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:32:04 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:32:05 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:32:05 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:32:05 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:32:05 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:32:05 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:32:06 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:32:15 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:32:16 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:32:16 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:32:16 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:32:16 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:32:17 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:32:17 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:32:17 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:32:27 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:32:27 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:32:28 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:32:28 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:32:28 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:32:28 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:32:28 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:32:28 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:32:38 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:32:39 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:32:39 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:32:39 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:32:39 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:32:40 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:32:40 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:32:40 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:32:49 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:32:50 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:32:50 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:32:50 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:32:50 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:32:51 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:32:51 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:32:51 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:33:02 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:33:02 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:33:03 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:33:03 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:33:03 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:33:03 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:33:03 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:33:04 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+DEBUG:matplotlib:matplotlib data path: C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\matplotlib\mpl-data
+DEBUG:matplotlib:CONFIGDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib:interactive is False
+DEBUG:matplotlib:platform is win32
+DEBUG:matplotlib:CACHEDIR=C:\Users\320291522\.matplotlib
+DEBUG:matplotlib.font_manager:Using fontManager instance from C:\Users\320291522\.matplotlib\fontlist-v390.json
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\neuralset\extractors\base.py:707: UserWarning: LabelEncoder: event_types has not been set, are you sure you want to apply this extractor to all events?
+  warnings.warn(
+2026-04-07 21:33:16 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+2026-04-07 21:33:17 - WARNING - neuralset.extractors.base:798 - Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+WARNING:neuralset.extractors.base:Missing events will be encoded using the default all-zero value (for example, 0 or a zero vector/tensor), which may be indistinguishable from a valid class if that class is also mapped to zeros. Set treat_missing_as_separate_class=True to avoid this.
+INFO - Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+INFO:tribev2.demo_utils:Loading model from d:\ni-project\neurolens\tribe_model\best.ckpt
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:439: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+C:\Tools\MiniForge3\envs\neurolens\Lib\site-packages\x_transformers\x_transformers.py:461: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @autocast(enabled = False)
+[21:33:18 WARNING] Removing extractor audio as there are no corresponding events
+WARNING:tribev2.main:Removing extractor audio as there are no corresponding events
+[21:33:18 WARNING] Removing extractor video as there are no corresponding events
+WARNING:tribev2.main:Removing extractor video as there are no corresponding events
+[21:33:18 INFO] Preparing extractor: text
+INFO:tribev2.main:Preparing extractor: text
+[21:33:18 INFO] Preparing extractor: subject_id
+INFO:tribev2.main:Preparing extractor: subject_id
+2026-04-07 21:33:18 - WARNING - neuralset.extractors.base:824 - LabelEncoder has only found one label: {'default'}. This was probably not intended.
+WARNING:neuralset.extractors.base:LabelEncoder has only found one label: {'default'}. This was probably not intended.
+[21:33:18 INFO] Building dataloader for split all
+INFO:tribev2.main:Building dataloader for split all
+  0%|          | 0/1 [00:00<?, ?it/s]  0%|          | 0/1 [00:00<?, ?it/s]
+100%|##########| 1/1 [03:52<00:00, 232.14s/it]100%|##########| 1/1 [03:54<00:00, 234.50s/it]
+INFO - Predicted 2 / 100 segments (2.0% kept)
+INFO:tribev2.demo_utils:Predicted 2 / 100 segments (2.0% kept)
+DEBUG:httpcore.connection:close.started
+DEBUG:httpcore.connection:close.complete
